@@ -10,11 +10,19 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "In this task, you will refactor the `api-dogs` project to follow the **Model-View-Controller (MVC)** architectural pattern and implement a dedicated routing system. This will make your code more organized, scalable, and maintainable.",
   "dependencies": {
     "express": "^5.1.0"
   },
   "devDependencies": {
     "nodemon": "^3.1.10"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FullStack-DP/api-dogs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/FullStack-DP/api-dogs/issues"
+  },
+  "homepage": "https://github.com/FullStack-DP/api-dogs#readme"
 }

@@ -1,4 +1,4 @@
-const Dog = require("./dogLib");
+const Dog = require("./dogModelno");
 
 // GET /dogs
 const getAllDogs = (req, res) => {
